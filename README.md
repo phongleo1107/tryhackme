@@ -1,2 +1,2 @@
 # tryhackme
-Personal Repo for THM Notes &amp; Labs
+Personal Repo for THM Notes and Labs
